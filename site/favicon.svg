@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>yearbook-md</title>
+  <rect width="64" height="64" rx="12" fill="#0f1a38"/>
+  <g fill="#d4aa4a" transform="translate(7 8) scale(.5)">
+    <g fill="none" stroke="#d4aa4a" stroke-width="3" stroke-linecap="round"><path d="M40 88A36 36 0 0 1 22 30"/><path d="M60 88A36 36 0 0 0 78 30" transform="translate(0 0)"/></g>
+    <ellipse cx="22" cy="72" rx="9" ry="4" transform="rotate(235 22 72)"/><ellipse cx="17" cy="56" rx="9" ry="4" transform="rotate(260 17 56)"/><ellipse cx="19" cy="40" rx="9" ry="4" transform="rotate(290 19 40)"/>
+    <ellipse cx="78" cy="72" rx="9" ry="4" transform="rotate(-55 78 72)"/><ellipse cx="83" cy="56" rx="9" ry="4" transform="rotate(-80 83 56)"/><ellipse cx="81" cy="40" rx="9" ry="4" transform="rotate(-110 81 40)"/>
+    <path d="M50 42C43 38 35 38 29 40V62C35 60 43 60 50 64C57 60 65 60 71 62V40C65 38 57 38 50 42ZM50 42V64" fill="none" stroke="#d4aa4a" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

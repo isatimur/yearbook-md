@@ -1,0 +1,269 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/yearbook-md/main/schema/yearbook-md.schema.json",
+  "school": "Lanternfish Art School",
+  "year": "2026",
+  "motto": "Make something before lunch.",
+  "theme": "scrapbook",
+  "paper": "letter",
+  "lang": "en",
+  "staff": [
+    {
+      "name": "Dmitri Barakat",
+      "role": "Languages",
+      "quote": "Late bus, great stories."
+    },
+    {
+      "name": "Ines Qureshi",
+      "role": "PE and games",
+      "quote": "Draw the map as you walk."
+    },
+    {
+      "name": "Idris Dahl",
+      "role": "Librarian",
+      "quote": "Make the mess, then tidy it."
+    },
+    {
+      "name": "Nia Okafor",
+      "role": "Office manager",
+      "quote": "Still looking for my other sock."
+    }
+  ],
+  "classes": [
+    {
+      "name": "Printmaking",
+      "teacher": "Tutor: Rosa Ibarra",
+      "members": [
+        {
+          "name": "Wilhelmina Featherstonehaugh-Ormsby",
+          "quote": "I carve what I cannot say out loud, and I ink it twice just to be sure it holds."
+        },
+        {
+          "name": "Jo",
+          "quote": "Ink on my sleeves again."
+        },
+        {
+          "name": "Idris Novak",
+          "quote": "Wrote it down so I would not forget."
+        },
+        {
+          "name": "Nia Costa",
+          "quote": "Left the door open on purpose."
+        },
+        {
+          "name": "Emre Brandt"
+        },
+        {
+          "name": "Ada Lovelace-Grey",
+          "quote": "Built it twice, liked it better."
+        },
+        {
+          "name": "Bruno Reyes",
+          "quote": "Curious first, clever later."
+        },
+        {
+          "name": "Elena Rahman",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Tomas Barakat",
+          "quote": "Say yes to the weird club."
+        }
+      ]
+    },
+    {
+      "name": "Ceramics",
+      "teacher": "Tutor: Tariq Aziz",
+      "members": [
+        {
+          "name": "Anders Whitfield",
+          "quote": "Ask the odd question."
+        },
+        {
+          "name": "Thea Ferreira",
+          "quote": "Built it twice, liked it better."
+        },
+        {
+          "name": "Kenji Volkov"
+        },
+        {
+          "name": "Amara Tanaka",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Dmitri Laurent",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Ines Falk",
+          "quote": "The best seat is by the window."
+        },
+        {
+          "name": "Idris Aziz",
+          "quote": "Plan loosely, laugh loudly."
+        },
+        {
+          "name": "Nia Marchetti",
+          "quote": "Be kind, then be early."
+        }
+      ]
+    },
+    {
+      "name": "Illustration",
+      "teacher": "Tutor: Maya Sato",
+      "members": [
+        {
+          "name": "Caleb Novak",
+          "quote": "Curious first, clever later."
+        },
+        {
+          "name": "Lena Costa",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Mateo Brandt",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Sana Lovelace-Grey",
+          "quote": "The best seat is by the window."
+        },
+        {
+          "name": "Kofi Reyes",
+          "quote": "Plan loosely, laugh loudly."
+        },
+        {
+          "name": "Yara Rahman",
+          "quote": "Be kind, then be early."
+        },
+        {
+          "name": "Anders Barakat",
+          "quote": "Late bus, great stories."
+        },
+        {
+          "name": "Thea Qureshi"
+        },
+        {
+          "name": "Kenji Dahl",
+          "quote": "Make the mess, then tidy it."
+        },
+        {
+          "name": "Amara Okafor",
+          "quote": "Still looking for my other sock."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "The spring concert",
+      "date": "April",
+      "caption": "Forty voices, two guitars and a recorder that came in early."
+    },
+    {
+      "title": "Bridge-building week",
+      "date": "February",
+      "caption": "Spaghetti and tape, six teams, one bridge that held a full mug."
+    },
+    {
+      "title": "Class trip to the coast",
+      "date": "May",
+      "caption": "Rock pools in the morning, chips on the wall at noon."
+    },
+    {
+      "title": "Winter fair",
+      "date": "December",
+      "caption": "Stalls, lanterns and the great jam-jar tombola."
+    }
+  ],
+  "superlatives": [
+    {
+      "title": "Most likely to be fashionably late",
+      "winners": [
+        "Dmitri Barakat"
+      ]
+    },
+    {
+      "title": "Best laugh",
+      "winners": [
+        "Sana Farouk",
+        "Kofi Yilmaz"
+      ]
+    },
+    {
+      "title": "Always has a plan B",
+      "winners": [
+        "Luca Nilsson"
+      ]
+    },
+    {
+      "title": "Quietest genius",
+      "winners": [
+        "Noor Ibarra"
+      ]
+    },
+    {
+      "title": "Best dressed",
+      "winners": [
+        "Tomas Whitfield",
+        "Freya Ferreira"
+      ]
+    },
+    {
+      "title": "Most likely to start a band",
+      "winners": [
+        "Ines Lovelace-Grey",
+        "Idris Reyes",
+        "Nia Rahman"
+      ]
+    },
+    {
+      "title": "Kindest to the new kids",
+      "winners": [
+        "Kofi Aziz"
+      ]
+    },
+    {
+      "title": "Best paper plane",
+      "winners": [
+        "Mei Okafor"
+      ]
+    }
+  ],
+  "memories": [
+    {
+      "text": "The rain started during the relay, so we kept running and nobody went in.",
+      "by": "Amara O."
+    },
+    {
+      "text": "We turned the spare classroom into a cinema with two lamps and a bedsheet.",
+      "by": "Mateo R."
+    },
+    {
+      "text": "Mr Hale let us build the bridge from spaghetti, then ate the evidence.",
+      "by": "Priya N."
+    },
+    {
+      "text": "The whole year group sang off key on the coach and it was perfect.",
+      "by": "Jonas L."
+    },
+    {
+      "text": "I will miss the smell of the art room on a wet Tuesday.",
+      "by": "Elena M."
+    },
+    {
+      "text": "Somebody hid a cake in the library and we found it in March.",
+      "by": "Dmitri V."
+    },
+    {
+      "text": "Lunch on the roof was against the rules, so we called it a science trip.",
+      "by": "Sana H."
+    },
+    {
+      "text": "The class plant survived three terms. We named it Gerald.",
+      "by": "Luca M."
+    }
+  ],
+  "signatures": {
+    "pages": 2
+  }
+}

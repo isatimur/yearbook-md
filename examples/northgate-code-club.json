@@ -1,0 +1,204 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/yearbook-md/main/schema/yearbook-md.schema.json",
+  "school": "Northgate Code Club",
+  "year": "2026",
+  "motto": "Ship the small thing.",
+  "theme": "midnight",
+  "paper": "a4",
+  "lang": "en",
+  "staff": [
+    {
+      "name": "Felix Brandt",
+      "role": "Club lead",
+      "quote": "Read the error twice."
+    },
+    {
+      "name": "Zara Qureshi",
+      "role": "Mentor"
+    },
+    {
+      "name": "Emre Yilmaz",
+      "role": "Mentor"
+    }
+  ],
+  "classes": [
+    {
+      "name": "Robotics crew",
+      "teacher": "Thursdays, room 4",
+      "members": [
+        {
+          "name": "Mei Okafor",
+          "quote": "Every good day starts with toast."
+        },
+        {
+          "name": "Oskar Moretti",
+          "quote": "Wrote it down so I would not forget."
+        },
+        {
+          "name": "Zara Holm"
+        },
+        {
+          "name": "Caleb Nilsson",
+          "quote": "Ask the odd question."
+        },
+        {
+          "name": "Lena Rossi",
+          "quote": "Built it twice, liked it better."
+        },
+        {
+          "name": "Mateo Okoye"
+        },
+        {
+          "name": "Sana Haddad",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Kofi Silva",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Yara Adeyemi",
+          "quote": "The best seat is by the window."
+        }
+      ]
+    },
+    {
+      "name": "Game jam crew",
+      "teacher": "Fridays, the lab",
+      "members": [
+        {
+          "name": "Zara Lovelace-Grey",
+          "quote": "Be kind, then be early."
+        },
+        {
+          "name": "Caleb Reyes",
+          "quote": "Late bus, great stories."
+        },
+        {
+          "name": "Lena Rahman"
+        },
+        {
+          "name": "Mateo Barakat",
+          "quote": "Make the mess, then tidy it."
+        },
+        {
+          "name": "Sana Qureshi",
+          "quote": "Still looking for my other sock."
+        },
+        {
+          "name": "Kofi Dahl",
+          "quote": "Practice is a kind of patience."
+        },
+        {
+          "name": "Yara Okafor",
+          "quote": "Small steps, long road."
+        },
+        {
+          "name": "Anders Moretti",
+          "quote": "Always one more lap."
+        },
+        {
+          "name": "Thea Holm",
+          "quote": "Bring snacks to every plan."
+        },
+        {
+          "name": "Kenji Nilsson",
+          "quote": "Quiet hands, loud ideas."
+        },
+        {
+          "name": "Amara Rossi"
+        },
+        {
+          "name": "Dmitri Okoye",
+          "quote": "Wrote it down so I would not forget."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "First hackathon",
+      "date": "March",
+      "caption": "Twelve hours, three pizzas and one working robot arm."
+    },
+    {
+      "title": "Demo night",
+      "date": "June",
+      "caption": "Every crew showed something. Two of them even worked."
+    },
+    {
+      "title": "Open source Saturday",
+      "date": "September",
+      "caption": "Our first pull request was merged before lunch."
+    },
+    {
+      "title": "Winter game jam",
+      "date": "December",
+      "caption": "The theme was \"light\". We made six games about lamps."
+    }
+  ],
+  "superlatives": [
+    {
+      "title": "Most likely to be fashionably late",
+      "winners": [
+        "Priya Haddad"
+      ]
+    },
+    {
+      "title": "Best laugh",
+      "winners": [
+        "Jonas Novak",
+        "Noor Costa"
+      ]
+    },
+    {
+      "title": "Always has a plan B",
+      "winners": [
+        "Elena Tanaka"
+      ]
+    },
+    {
+      "title": "Quietest genius",
+      "winners": [
+        "Dmitri Barakat"
+      ]
+    },
+    {
+      "title": "Best dressed",
+      "winners": [
+        "Sana Farouk",
+        "Kofi Yilmaz"
+      ]
+    },
+    {
+      "title": "Most likely to start a band",
+      "winners": [
+        "Luca Nilsson",
+        "Mei Rossi",
+        "Oskar Okoye"
+      ]
+    }
+  ],
+  "memories": [
+    {
+      "text": "Mr Hale let us build the bridge from spaghetti, then ate the evidence.",
+      "by": "Priya N."
+    },
+    {
+      "text": "The whole year group sang off key on the coach and it was perfect.",
+      "by": "Jonas L."
+    },
+    {
+      "text": "I will miss the smell of the art room on a wet Tuesday.",
+      "by": "Elena M."
+    },
+    {
+      "text": "Somebody hid a cake in the library and we found it in March.",
+      "by": "Dmitri V."
+    }
+  ],
+  "signatures": {
+    "pages": 1,
+    "prompt": "Leave a commit message for the club."
+  }
+}

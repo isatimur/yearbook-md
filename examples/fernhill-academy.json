@@ -1,0 +1,253 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/yearbook-md/main/schema/yearbook-md.schema.json",
+  "school": "Fernhill Academy",
+  "year": "2026",
+  "motto": "Curious today, kind always.",
+  "theme": "collegiate",
+  "paper": "a4",
+  "lang": "en",
+  "staff": [
+    {
+      "name": "Priya Haddad",
+      "role": "Science",
+      "quote": "Be kind, then be early."
+    },
+    {
+      "name": "Luca Silva",
+      "role": "Art",
+      "quote": "Late bus, great stories."
+    },
+    {
+      "name": "Mei Adeyemi",
+      "role": "Music",
+      "quote": "Draw the map as you walk."
+    },
+    {
+      "name": "Oskar Whitfield",
+      "role": "Languages",
+      "quote": "Make the mess, then tidy it."
+    },
+    {
+      "name": "Zara Ferreira",
+      "role": "PE and games",
+      "quote": "Still looking for my other sock."
+    }
+  ],
+  "classes": [
+    {
+      "name": "Class 6A",
+      "teacher": "Ms Ines Barakat",
+      "members": [
+        {
+          "name": "Elena Tanaka",
+          "quote": "Built it twice, liked it better."
+        },
+        {
+          "name": "Tomas Laurent",
+          "quote": "Curious first, clever later."
+        },
+        {
+          "name": "Freya Falk",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Hugo Aziz",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Rosa Marchetti",
+          "quote": "The best seat is by the window."
+        },
+        {
+          "name": "Soren Mensah"
+        },
+        {
+          "name": "Maya Farouk",
+          "quote": "Be kind, then be early."
+        },
+        {
+          "name": "Jonas Yilmaz",
+          "quote": "Late bus, great stories."
+        },
+        {
+          "name": "Noor Kowalski",
+          "quote": "Draw the map as you walk."
+        },
+        {
+          "name": "Rafael Lindqvist",
+          "quote": "Make the mess, then tidy it."
+        },
+        {
+          "name": "Leila Duarte",
+          "quote": "Still looking for my other sock."
+        },
+        {
+          "name": "Felix Berg",
+          "quote": "Practice is a kind of patience."
+        },
+        {
+          "name": "Mira Ibarra",
+          "quote": "Small steps, long road."
+        },
+        {
+          "name": "Tariq Sato"
+        }
+      ]
+    },
+    {
+      "name": "Class 6B",
+      "teacher": "Mr Oskar Holm",
+      "members": [
+        {
+          "name": "Tomas Whitfield",
+          "quote": "Quiet hands, loud ideas."
+        },
+        {
+          "name": "Freya Ferreira",
+          "quote": "Every good day starts with toast."
+        },
+        {
+          "name": "Hugo Volkov",
+          "quote": "Wrote it down so I would not forget."
+        },
+        {
+          "name": "Rosa Tanaka",
+          "quote": "Left the door open on purpose."
+        },
+        {
+          "name": "Soren Laurent",
+          "quote": "Ask the odd question."
+        },
+        {
+          "name": "Maya Falk"
+        },
+        {
+          "name": "Jonas Aziz",
+          "quote": "Curious first, clever later."
+        },
+        {
+          "name": "Noor Marchetti",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Rafael Mensah",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Leila Farouk",
+          "quote": "The best seat is by the window."
+        },
+        {
+          "name": "Felix Yilmaz",
+          "quote": "Plan loosely, laugh loudly."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Sports day",
+      "date": "June",
+      "caption": "Relay teams, a wobbly egg-and-spoon final and one very long three-legged race."
+    },
+    {
+      "title": "The spring concert",
+      "date": "April",
+      "caption": "Forty voices, two guitars and a recorder that came in early."
+    },
+    {
+      "title": "Bridge-building week",
+      "date": "February",
+      "caption": "Spaghetti and tape, six teams, one bridge that held a full mug."
+    },
+    {
+      "title": "Class trip to the coast",
+      "date": "May",
+      "caption": "Rock pools in the morning, chips on the wall at noon."
+    }
+  ],
+  "superlatives": [
+    {
+      "title": "Most likely to be fashionably late",
+      "winners": [
+        "Kofi Aziz"
+      ]
+    },
+    {
+      "title": "Best laugh",
+      "winners": [
+        "Mei Okafor",
+        "Oskar Moretti"
+      ]
+    },
+    {
+      "title": "Always has a plan B",
+      "winners": [
+        "Rafael Lindqvist"
+      ]
+    },
+    {
+      "title": "Quietest genius",
+      "winners": [
+        "Freya Haddad"
+      ]
+    },
+    {
+      "title": "Best dressed",
+      "winners": [
+        "Idris Novak",
+        "Nia Costa"
+      ]
+    },
+    {
+      "title": "Most likely to start a band",
+      "winners": [
+        "Yara Tanaka",
+        "Anders Laurent",
+        "Thea Falk"
+      ]
+    },
+    {
+      "title": "Kindest to the new kids",
+      "winners": [
+        "Oskar Barakat"
+      ]
+    },
+    {
+      "title": "Best paper plane",
+      "winners": [
+        "Leila Farouk"
+      ]
+    }
+  ],
+  "memories": [
+    {
+      "text": "The rain started during the relay, so we kept running and nobody went in.",
+      "by": "Amara O."
+    },
+    {
+      "text": "We turned the spare classroom into a cinema with two lamps and a bedsheet.",
+      "by": "Mateo R."
+    },
+    {
+      "text": "Mr Hale let us build the bridge from spaghetti, then ate the evidence.",
+      "by": "Priya N."
+    },
+    {
+      "text": "The whole year group sang off key on the coach and it was perfect.",
+      "by": "Jonas L."
+    },
+    {
+      "text": "I will miss the smell of the art room on a wet Tuesday.",
+      "by": "Elena M."
+    },
+    {
+      "text": "Somebody hid a cake in the library and we found it in March.",
+      "by": "Dmitri V."
+    }
+  ],
+  "signatures": {
+    "pages": 2,
+    "prompt": "Sign here, write a line, draw something small."
+  }
+}

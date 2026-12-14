@@ -1,0 +1,215 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/yearbook-md/main/schema/yearbook-md.schema.json",
+  "school": "Harbour Rowing Club",
+  "year": "2025-26",
+  "motto": "Pull together, finish together.",
+  "theme": "varsity",
+  "paper": "square",
+  "lang": "en",
+  "staff": [
+    {
+      "name": "Coach Idris Falk",
+      "role": "Head coach",
+      "quote": "Rate low, power high."
+    },
+    {
+      "name": "Thea Brandt",
+      "role": "Cox coach"
+    }
+  ],
+  "classes": [
+    {
+      "name": "The Eights",
+      "teacher": "Stroke: Nia Dahl",
+      "members": [
+        {
+          "name": "Sana Farouk",
+          "quote": "Bring snacks to every plan."
+        },
+        {
+          "name": "Kofi Yilmaz",
+          "quote": "Quiet hands, loud ideas."
+        },
+        {
+          "name": "Yara Kowalski",
+          "quote": "Every good day starts with toast."
+        },
+        {
+          "name": "Anders Lindqvist",
+          "quote": "Wrote it down so I would not forget."
+        },
+        {
+          "name": "Thea Duarte",
+          "quote": "Left the door open on purpose."
+        },
+        {
+          "name": "Kenji Berg"
+        },
+        {
+          "name": "Amara Ibarra",
+          "quote": "Built it twice, liked it better."
+        },
+        {
+          "name": "Dmitri Sato",
+          "quote": "Curious first, clever later."
+        },
+        {
+          "name": "Ines Nair",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Idris Novak",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Nia Costa",
+          "quote": "The best seat is by the window."
+        },
+        {
+          "name": "Emre Brandt",
+          "quote": "Plan loosely, laugh loudly."
+        },
+        {
+          "name": "Ada Lovelace-Grey",
+          "quote": "Be kind, then be early."
+        },
+        {
+          "name": "Bruno Reyes"
+        },
+        {
+          "name": "Elena Rahman",
+          "quote": "Draw the map as you walk."
+        },
+        {
+          "name": "Tomas Barakat",
+          "quote": "Make the mess, then tidy it."
+        }
+      ]
+    },
+    {
+      "name": "The Fours",
+      "teacher": "Stroke: Caleb Whitfield",
+      "members": [
+        {
+          "name": "Rafael Lindqvist",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Leila Duarte",
+          "quote": "The best seat is by the window."
+        },
+        {
+          "name": "Felix Berg"
+        },
+        {
+          "name": "Mira Ibarra",
+          "quote": "Be kind, then be early."
+        },
+        {
+          "name": "Tariq Sato",
+          "quote": "Late bus, great stories."
+        },
+        {
+          "name": "Priya Nair"
+        },
+        {
+          "name": "Luca Novak",
+          "quote": "Make the mess, then tidy it."
+        },
+        {
+          "name": "Mei Costa",
+          "quote": "Still looking for my other sock."
+        },
+        {
+          "name": "Oskar Brandt",
+          "quote": "Practice is a kind of patience."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Head of the Harbour",
+      "date": "October",
+      "caption": "Twelve boats, one tide, and a very cold start line."
+    },
+    {
+      "title": "Winter training camp",
+      "date": "January",
+      "caption": "Ergs in the boathouse and hot soup after every session."
+    },
+    {
+      "title": "Spring regatta",
+      "date": "April",
+      "caption": "Two podiums and one boat that went round twice."
+    },
+    {
+      "title": "End of season barbecue",
+      "date": "July",
+      "caption": "Medals, burnt sausages and a speech that ran long."
+    }
+  ],
+  "superlatives": [
+    {
+      "title": "Most likely to be fashionably late",
+      "winners": [
+        "Jonas Novak"
+      ]
+    },
+    {
+      "title": "Best laugh",
+      "winners": [
+        "Elena Tanaka",
+        "Tomas Laurent"
+      ]
+    },
+    {
+      "title": "Always has a plan B",
+      "winners": [
+        "Dmitri Barakat"
+      ]
+    },
+    {
+      "title": "Quietest genius",
+      "winners": [
+        "Sana Farouk"
+      ]
+    },
+    {
+      "title": "Best dressed",
+      "winners": [
+        "Luca Nilsson",
+        "Mei Rossi"
+      ]
+    },
+    {
+      "title": "Most likely to start a band",
+      "winners": [
+        "Noor Ibarra",
+        "Rafael Sato",
+        "Leila Nair"
+      ]
+    }
+  ],
+  "memories": [
+    {
+      "text": "The rain started during the relay, so we kept running and nobody went in.",
+      "by": "Amara O."
+    },
+    {
+      "text": "We turned the spare classroom into a cinema with two lamps and a bedsheet.",
+      "by": "Mateo R."
+    },
+    {
+      "text": "Mr Hale let us build the bridge from spaghetti, then ate the evidence.",
+      "by": "Priya N."
+    },
+    {
+      "text": "The whole year group sang off key on the coach and it was perfect.",
+      "by": "Jonas L."
+    }
+  ],
+  "signatures": {
+    "pages": 1
+  }
+}

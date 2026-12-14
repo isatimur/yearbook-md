@@ -1,0 +1,307 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/yearbook-md/main/schema/yearbook-md.schema.json",
+  "school": "Thornbury Grammar",
+  "year": "1962",
+  "motto": "Facta, non verba.",
+  "theme": "gazette",
+  "paper": "a4",
+  "lang": "en",
+  "staff": [
+    {
+      "name": "Noor Ibarra",
+      "role": "Office manager",
+      "quote": "Draw the map as you walk."
+    },
+    {
+      "name": "Rafael Sato",
+      "role": "Caretaker",
+      "quote": "Make the mess, then tidy it."
+    },
+    {
+      "name": "Leila Nair",
+      "role": "Head teacher",
+      "quote": "Still looking for my other sock."
+    },
+    {
+      "name": "Felix Novak",
+      "role": "Maths",
+      "quote": "Practice is a kind of patience."
+    },
+    {
+      "name": "Mira Costa",
+      "role": "Science",
+      "quote": "Small steps, long road."
+    },
+    {
+      "name": "Tariq Brandt",
+      "role": "Art",
+      "quote": "Always one more lap."
+    },
+    {
+      "name": "Priya Lovelace-Grey",
+      "role": "Music",
+      "quote": "Bring snacks to every plan."
+    }
+  ],
+  "classes": [
+    {
+      "name": "Upper Sixth",
+      "teacher": "Form master: Mr Anders Nilsson",
+      "members": [
+        {
+          "name": "Jonas Novak",
+          "quote": "Always one more lap."
+        },
+        {
+          "name": "Noor Costa",
+          "quote": "Bring snacks to every plan."
+        },
+        {
+          "name": "Rafael Brandt",
+          "quote": "Quiet hands, loud ideas."
+        },
+        {
+          "name": "Leila Lovelace-Grey",
+          "quote": "Every good day starts with toast."
+        },
+        {
+          "name": "Felix Reyes",
+          "quote": "Wrote it down so I would not forget."
+        },
+        {
+          "name": "Mira Rahman",
+          "quote": "Left the door open on purpose."
+        },
+        {
+          "name": "Tariq Barakat",
+          "quote": "Ask the odd question."
+        },
+        {
+          "name": "Priya Qureshi",
+          "quote": "Built it twice, liked it better."
+        },
+        {
+          "name": "Luca Dahl",
+          "quote": "Curious first, clever later."
+        },
+        {
+          "name": "Mei Okafor",
+          "quote": "Lost the race, won the picnic."
+        },
+        {
+          "name": "Oskar Moretti",
+          "quote": "Say yes to the weird club."
+        },
+        {
+          "name": "Zara Holm",
+          "quote": "The best seat is by the window."
+        },
+        {
+          "name": "Caleb Nilsson",
+          "quote": "Plan loosely, laugh loudly."
+        },
+        {
+          "name": "Lena Rossi",
+          "quote": "Be kind, then be early."
+        },
+        {
+          "name": "Mateo Okoye",
+          "quote": "Late bus, great stories."
+        },
+        {
+          "name": "Sana Haddad",
+          "quote": "Draw the map as you walk."
+        },
+        {
+          "name": "Kofi Silva",
+          "quote": "Make the mess, then tidy it."
+        },
+        {
+          "name": "Yara Adeyemi",
+          "quote": "Still looking for my other sock."
+        },
+        {
+          "name": "Anders Whitfield",
+          "quote": "Practice is a kind of patience."
+        },
+        {
+          "name": "Thea Ferreira",
+          "quote": "Small steps, long road."
+        },
+        {
+          "name": "Kenji Volkov",
+          "quote": "Always one more lap."
+        },
+        {
+          "name": "Amara Tanaka",
+          "quote": "Bring snacks to every plan."
+        },
+        {
+          "name": "Dmitri Laurent",
+          "quote": "Quiet hands, loud ideas."
+        },
+        {
+          "name": "Ines Falk",
+          "quote": "Every good day starts with toast."
+        },
+        {
+          "name": "Idris Aziz",
+          "quote": "Wrote it down so I would not forget."
+        },
+        {
+          "name": "Nia Marchetti",
+          "quote": "Left the door open on purpose."
+        },
+        {
+          "name": "Emre Mensah",
+          "quote": "Ask the odd question."
+        },
+        {
+          "name": "Ada Farouk",
+          "quote": "Built it twice, liked it better."
+        },
+        {
+          "name": "Bruno Yilmaz",
+          "quote": "Curious first, clever later."
+        },
+        {
+          "name": "Elena Kowalski",
+          "quote": "Lost the race, won the picnic."
+        }
+      ]
+    },
+    {
+      "name": "Lower Sixth",
+      "teacher": "Form mistress: Ms Leila Farouk",
+      "members": [
+        {
+          "name": "Oskar Barakat",
+          "quote": "Practice is a kind of patience."
+        },
+        {
+          "name": "Zara Qureshi"
+        },
+        {
+          "name": "Caleb Dahl"
+        },
+        {
+          "name": "Lena Okafor",
+          "quote": "Bring snacks to every plan."
+        },
+        {
+          "name": "Mateo Moretti"
+        },
+        {
+          "name": "Sana Holm",
+          "quote": "Every good day starts with toast."
+        },
+        {
+          "name": "Kofi Nilsson",
+          "quote": "Wrote it down so I would not forget."
+        },
+        {
+          "name": "Yara Rossi"
+        },
+        {
+          "name": "Anders Okoye",
+          "quote": "Ask the odd question."
+        },
+        {
+          "name": "Thea Haddad"
+        },
+        {
+          "name": "Kenji Silva"
+        },
+        {
+          "name": "Amara Adeyemi",
+          "quote": "Lost the race, won the picnic."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Sports day",
+      "date": "June",
+      "caption": "Relay teams, a wobbly egg-and-spoon final and one very long three-legged race."
+    },
+    {
+      "title": "The spring concert",
+      "date": "April",
+      "caption": "Forty voices, two guitars and a recorder that came in early."
+    },
+    {
+      "title": "Bridge-building week",
+      "date": "February",
+      "caption": "Spaghetti and tape, six teams, one bridge that held a full mug."
+    },
+    {
+      "title": "Class trip to the coast",
+      "date": "May",
+      "caption": "Rock pools in the morning, chips on the wall at noon."
+    }
+  ],
+  "superlatives": [
+    {
+      "title": "Most likely to be fashionably late",
+      "winners": [
+        "Luca Nilsson"
+      ]
+    },
+    {
+      "title": "Best laugh",
+      "winners": [
+        "Noor Ibarra",
+        "Rafael Sato"
+      ]
+    },
+    {
+      "title": "Always has a plan B",
+      "winners": [
+        "Tomas Whitfield"
+      ]
+    },
+    {
+      "title": "Quietest genius",
+      "winners": [
+        "Ines Lovelace-Grey"
+      ]
+    },
+    {
+      "title": "Best dressed",
+      "winners": [
+        "Kofi Aziz",
+        "Yara Marchetti"
+      ]
+    }
+  ],
+  "memories": [
+    {
+      "text": "The rain started during the relay, so we kept running and nobody went in.",
+      "by": "Amara O."
+    },
+    {
+      "text": "We turned the spare classroom into a cinema with two lamps and a bedsheet.",
+      "by": "Mateo R."
+    },
+    {
+      "text": "Mr Hale let us build the bridge from spaghetti, then ate the evidence.",
+      "by": "Priya N."
+    },
+    {
+      "text": "The whole year group sang off key on the coach and it was perfect.",
+      "by": "Jonas L."
+    },
+    {
+      "text": "I will miss the smell of the art room on a wet Tuesday.",
+      "by": "Elena M."
+    },
+    {
+      "text": "Somebody hid a cake in the library and we found it in March.",
+      "by": "Dmitri V."
+    }
+  ],
+  "signatures": {
+    "pages": 2
+  }
+}

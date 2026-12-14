@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/yearbook-md/main/schema/yearbook-md.schema.json",
+  "title": "Yearbook",
+  "description": "A school or club yearbook: classes with members, staff, events, superlatives, memories and signature pages.",
+  "type": "object",
+  "required": ["school", "year", "classes"],
+  "additionalProperties": false,
+  "$defs": {
+    "person": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "quote": { "type": "string", "maxLength": 90 },
+        "photo": { "type": "string", "maxLength": 240, "description": "Path to a png, jpg, webp or gif file, relative to this JSON file. Without it the page shows a monogram." }
+      }
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "school": { "type": "string", "minLength": 1, "maxLength": 60, "description": "School or club name." },
+    "year": { "type": "string", "minLength": 1, "maxLength": 9, "description": "For example 2026 or 2025-26." },
+    "motto": { "type": "string", "maxLength": 80 },
+    "theme": { "enum": ["collegiate", "varsity", "scrapbook", "gazette", "midnight"], "default": "collegiate" },
+    "paper": { "enum": ["a4", "letter", "square"], "default": "a4" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    },
+    "staff": {
+      "type": "array",
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "role": { "type": "string", "maxLength": 40 },
+          "quote": { "type": "string", "maxLength": 90 },
+          "photo": { "type": "string", "maxLength": 240 }
+        }
+      }
+    },
+    "classes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["name", "members"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "teacher": { "type": "string", "maxLength": 50 },
+          "members": { "type": "array", "minItems": 1, "maxItems": 120, "items": { "$ref": "#/$defs/person" } }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "required": ["title"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 50 },
+          "date": { "type": "string", "maxLength": 30 },
+          "caption": { "type": "string", "maxLength": 160 },
+          "photo": { "type": "string", "maxLength": 240 }
+        }
+      }
+    },
+    "superlatives": {
+      "type": "array",
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "required": ["title", "winners"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "winners": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "type": "string", "minLength": 1, "maxLength": 40 } }
+        }
+      }
+    },
+    "memories": {
+      "type": "array",
+      "maxItems": 36,
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "additionalProperties": false,
+        "properties": {
+          "text": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "by": { "type": "string", "maxLength": 40 }
+        }
+      }
+    },
+    "signatures": {
+      "type": "object",
+      "required": ["pages"],
+      "additionalProperties": false,
+      "properties": {
+        "pages": { "type": "integer", "minimum": 0, "maximum": 6, "default": 2 },
+        "prompt": { "type": "string", "maxLength": 100 }
+      }
+    }
+  }
+}

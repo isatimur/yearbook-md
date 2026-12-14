@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yearbook · Give your agent the class list and memories, get a printable yearbook.</title>
+<meta name="description" content="Give your agent the class list and memories, get a printable yearbook. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/yearbook-md/">
+<meta name="theme-color" content="#fbf6ea">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yearbook">
+<meta property="og:description" content="Give your agent the class list and memories, get a printable yearbook.">
+<meta property="og:url" content="https://isatimur.github.io/yearbook-md/">
+<meta property="og:image" content="https://isatimur.github.io/yearbook-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Yearbook: Give your agent the class list and memories, get a printable yearbook.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="yearbook home">
+      <svg viewBox="0 0 100 100" aria-hidden="true" width="34" height="34"><use href="#crest"/></svg>
+      <span>yearbook</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/yearbook-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="desk" aria-hidden="false">
+      <div class="pennant" aria-hidden="true"><span>YEARBOOK</span></div>
+      <div class="stack" aria-hidden="true"></div>
+      <div class="book">
+        <a class="pg pg-l" href="examples/fernhill-academy-collegiate.html"><img src="shots/collegiate-class.jpg" width="1270" height="1795" alt="A yearbook page in the collegiate theme: a grid of nine monogram portraits with names and quotes"></a>
+        <a class="pg pg-r" href="examples/fernhill-academy-collegiate.html"><img src="shots/collegiate-events.jpg" width="1270" height="1795" alt="The facing page: four event pictures with captions, drawn as simple scenes"></a>
+      </div>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kind">The open-source agent skill<br>Zero-dependency CLI</p>
+        <hr class="gold">
+        <h1>Build a yearbook worth keeping.</h1>
+        <p class="lede">Give your agent the class list and memories, get a printable yearbook.</p>
+        <div class="cta">
+          <a class="btn" href="https://github.com/isatimur/yearbook-md"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a>
+          <a class="btn btn-quiet" href="#install">Install the skill</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">What it does</h2>
+      <ul class="facts">
+        <li><b>A whole book.</b> Cover, contents, portrait grids per class, event spreads, superlatives, memories and signature pages.</li>
+        <li><b>Monograms, not faces.</b> A member without a photo gets a tasteful monogram tile. Add photos any time.</li>
+        <li><b>Clean pagination.</b> Long names and quotes shrink to fit. Nothing spills off a page.</li>
+        <li><b>Three papers.</b> A4, US Letter or a square booklet, from one JSON file.</li>
+        <li><b>Any script.</b> User text is escaped, and Arabic or Hebrew runs right to left.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="how-title">How it works</h2>
+        <blockquote class="ask">“Make a yearbook for Fernhill Academy, class of 2026. Two classes, the sports day photos, and a memory from each teacher.”</blockquote>
+      </div>
+      <ol class="steps">
+        <li><div><b>Give your agent the list.</b> Names, quotes, events and memories, in your own words.</div></li>
+        <li><div><b>It writes one JSON file.</b> The agent validates it and fixes every problem it finds.</div></li>
+        <li><div><b>Open it and print.</b> One HTML file, one sheet per page, ready for your printer or PDF.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type, frame and layout. Every picture below is real output from the engine. Open one to see the whole book.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/fernhill-academy-collegiate.html"><img src="shots/collegiate-class.jpg" width="1270" height="1795" loading="lazy" alt="Collegiate theme: navy and gold, Caslon small caps, monogram portraits in cream mats"></a>
+          <figcaption><b>collegiate</b> Navy and gold hardcover with laurels.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-academy-varsity.html"><img src="shots/varsity-class.jpg" width="1270" height="1795" loading="lazy" alt="Varsity theme: maroon stripe band, slab capitals, rounded portrait frames"></a>
+          <figcaption><b>varsity</b> Letterman jacket stripes and slab capitals.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-academy-scrapbook.html"><img src="shots/scrapbook-class.jpg" width="1270" height="1795" loading="lazy" alt="Scrapbook theme: taped polaroid portraits on graph paper with handwritten names"></a>
+          <figcaption><b>scrapbook</b> Taped polaroids on graph paper.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-academy-gazette.html"><img src="shots/gazette-class.jpg" width="1270" height="1795" loading="lazy" alt="Gazette theme: newspaper columns with ruled lines and greyscale portraits"></a>
+          <figcaption><b>gazette</b> School newspaper with a blackletter masthead.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-academy-midnight.html"><img src="shots/midnight-class.jpg" width="1270" height="1795" loading="lazy" alt="Midnight theme: ink-blue page, lime accent, large rounded monogram tiles"></a>
+          <figcaption><b>midnight</b> Ink-blue pages with a lime accent.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/yearbook-md
+/plugin install yearbook-md@yearbook-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/yearbook-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/yearbook-md render yearbook.json --out yearbook.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six invented schools and clubs. Each is a single JSON file in the repository.</p>
+      <ul class="ex">
+        <li><a href="examples/fernhill-academy-collegiate.html"><b>Fernhill Academy</b><span>Two classes, staff, events. Collegiate, A4.</span></a></li>
+        <li><a href="examples/harbour-rowing-club-varsity.html"><b>Harbour Rowing Club</b><span>Crews instead of classes. Varsity, square booklet.</span></a></li>
+        <li><a href="examples/lanternfish-art-school-scrapbook.html"><b>Lanternfish Art School</b><span>Three studios and a very long name. Scrapbook, US Letter.</span></a></li>
+        <li><a href="examples/thornbury-grammar-gazette.html"><b>Thornbury Grammar</b><span>Thirty sixth-formers over four pages. Gazette, A4.</span></a></li>
+        <li><a href="examples/northgate-code-club-midnight.html"><b>Northgate Code Club</b><span>Two crews and a game jam. Midnight, A4.</span></a></li>
+        <li><a href="examples/al-noor-school-collegiate.html"><b>مدرسة النور</b><span>Arabic, right to left, with a mixed-script class. Collegiate, A4.</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">yearbook-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/yearbook-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="crest" fill="#b08a2e"><path d="M45.1 86.7A35 35 0 0 1 28.5 24.400" fill="none" stroke="#b08a2e" stroke-width="2" stroke-linecap="round"/><ellipse cx="39" cy="88" rx="6.200" ry="2.600" transform="rotate(200 39 88)"/><ellipse cx="29" cy="80" rx="6.200" ry="2.600" transform="rotate(225 29 80)"/><ellipse cx="22" cy="70" rx="6.200" ry="2.600" transform="rotate(250 22 70)"/><ellipse cx="16" cy="58" rx="6.200" ry="2.600" transform="rotate(270 16 58)"/><ellipse cx="15" cy="46" rx="6.200" ry="2.600" transform="rotate(290 15 46)"/><ellipse cx="19" cy="34" rx="6.200" ry="2.600" transform="rotate(310 19 34)"/>
+      <g transform="translate(100 0) scale(-1 1)"><path d="M45.1 86.7A35 35 0 0 1 28.5 24.400" fill="none" stroke="#b08a2e" stroke-width="2" stroke-linecap="round"/><ellipse cx="39" cy="88" rx="6.200" ry="2.600" transform="rotate(200 39 88)"/><ellipse cx="29" cy="80" rx="6.200" ry="2.600" transform="rotate(225 29 80)"/><ellipse cx="22" cy="70" rx="6.200" ry="2.600" transform="rotate(250 22 70)"/><ellipse cx="16" cy="58" rx="6.200" ry="2.600" transform="rotate(270 16 58)"/><ellipse cx="15" cy="46" rx="6.200" ry="2.600" transform="rotate(290 15 46)"/><ellipse cx="19" cy="34" rx="6.200" ry="2.600" transform="rotate(310 19 34)"/></g>
+      <path d="M50 42C43 38 35 38 29 40V62C35 60 43 60 50 64C57 60 65 60 71 62V40C65 38 57 38 50 42ZM50 42V64" fill="none" stroke="#b08a2e" stroke-width="3" stroke-linejoin="round"/></g>
+  </defs>
+</svg>
+</body>
+</html>
